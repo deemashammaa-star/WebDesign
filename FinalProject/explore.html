@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore book recommendations by genre, title, and author with Cozy Reads.">
+
+    <title>Explore Books | Cozy Reads</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Cozy Reads</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html" aria-current="page">Explore Books</a></li>
+                <li><a href="tips.html">Reading Tips</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Component 1: Search and Filter -->
+        <section class="container">
+
+            <div class="page-intro">
+                <span class="eyebrow">DISCOVER YOUR NEXT STORY</span>
+
+                <h1>Explore Books</h1>
+
+                <p>
+                    Browse our recommendations and find a book
+                    that matches your interests.
+                </p>
+            </div>
+
+            <div class="search-panel" hidden>
+
+                <div class="search-field">
+                    <label for="book-search">Search Books</label>
+
+                    <input type="search"
+                           id="book-search"
+                           placeholder="Search by title or author...">
+                </div>
+
+                <div class="filter-field">
+                    <label for="genre-filter">Genre</label>
+
+                    <select id="genre-filter">
+                        <option value="all">All Genres</option>
+                        <option value="fantasy">Fantasy</option>
+                        <option value="mystery">Mystery</option>
+                        <option value="romance">Romance</option>
+                        <option value="self-help">Self-Help</option>
+                    </select>
+                </div>
+
+                <button type="button" id="clear-filters" class="btn">
+                    Clear
+                </button>
+
+            </div>
+
+            <!-- Component 2: Book Cards Grid -->
+
+            <h2 class="section-title">Books to Explore</h2>
+
+            <p id="result-count" role="status">
+                6 books found
+            </p>
+
+            <div class="explore-grid">
+
+                <!-- Book 1 -->
+                <article class="book-card explore-card"
+                         data-genre="fantasy">
+
+                    <div class="book-cover cover-green"
+                         aria-hidden="true">
+                        <span>The Hobbit</span>
+                        <small>J.R.R. Tolkien</small>
+                    </div>
+
+                    <div class="book-content">
+
+                        <h3>The Hobbit</h3>
+                        <p class="author">J.R.R. Tolkien</p>
+                        <span class="genre">Fantasy</span>
+
+                        <details>
+                            <summary>Read Summary</summary>
+
+                            <p>
+                                Bilbo Baggins leaves his comfortable
+                                home and joins a group of dwarves on
+                                an adventure to reclaim their lost
+                                treasure from a dragon.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- Book 2 -->
+                <article class="book-card explore-card"
+                         data-genre="romance">
+
+                    <div class="book-cover cover-rose"
+                         aria-hidden="true">
+                        <span>Pride and Prejudice</span>
+                        <small>Jane Austen</small>
+                    </div>
+
+                    <div class="book-content">
+
+                        <h3>Pride and Prejudice</h3>
+                        <p class="author">Jane Austen</p>
+                        <span class="genre">Romance</span>
+
+                        <details>
+                            <summary>Read Summary</summary>
+
+                            <p>
+                                Elizabeth Bennet navigates love,
+                                family expectations, and social
+                                differences while reconsidering
+                                her first impressions of Mr. Darcy.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- Book 3 -->
+                <article class="book-card explore-card"
+                         data-genre="mystery">
+
+                    <div class="book-cover cover-blue"
+                         aria-hidden="true">
+                        <span>The Hound of the Baskervilles</span>
+                        <small>Arthur Conan Doyle</small>
+                    </div>
+
+                    <div class="book-content">
+
+                        <h3>The Hound of the Baskervilles</h3>
+                        <p class="author">Arthur Conan Doyle</p>
+                        <span class="genre">Mystery</span>
+
+                        <details>
+                            <summary>Read Summary</summary>
+
+                            <p>
+                                Sherlock Holmes and Dr. Watson
+                                investigate a mysterious death
+                                connected to a family legend
+                                about a supernatural hound.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- Book 4 -->
+                <article class="book-card explore-card"
+                         data-genre="self-help">
+
+                    <div class="book-cover cover-gold"
+                         aria-hidden="true">
+                        <span>Atomic Habits</span>
+                        <small>James Clear</small>
+                    </div>
+
+                    <div class="book-content">
+
+                        <h3>Atomic Habits</h3>
+                        <p class="author">James Clear</p>
+                        <span class="genre">Self-Help</span>
+
+                        <details>
+                            <summary>Read Summary</summary>
+
+                            <p>
+                                A practical guide to developing
+                                better habits through small,
+                                consistent changes in everyday life.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- Book 5 -->
+                <article class="book-card explore-card"
+                         data-genre="fantasy">
+
+                    <div class="book-cover cover-sage"
+                         aria-hidden="true">
+                        <span>The Wonderful Wizard of Oz</span>
+                        <small>L. Frank Baum</small>
+                    </div>
+
+                    <div class="book-content">
+
+                        <h3>The Wonderful Wizard of Oz</h3>
+                        <p class="author">L. Frank Baum</p>
+                        <span class="genre">Fantasy</span>
+
+                        <details>
+                            <summary>Read Summary</summary>
+
+                            <p>
+                                Dorothy travels through the magical
+                                land of Oz with new friends as she
+                                searches for a way to return home.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- Book 6 -->
+                <article class="book-card explore-card"
+                         data-genre="romance">
+
+                    <div class="book-cover cover-plum"
+                         aria-hidden="true">
+                        <span>Persuasion</span>
+                        <small>Jane Austen</small>
+                    </div>
+
+                    <div class="book-content">
+
+                        <h3>Persuasion</h3>
+                        <p class="author">Jane Austen</p>
+                        <span class="genre">Romance</span>
+
+                        <details>
+                            <summary>Read Summary</summary>
+
+                            <p>
+                                Anne Elliot reconnects with a former
+                                love years after ending their
+                                engagement, exploring regret,
+                                personal growth, and second chances.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- Empty Search Results -->
+            <div id="no-results" class="empty-state" hidden>
+
+                <h2>No matching books found</h2>
+
+                <p>
+                    Try another title, author, or genre.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; <span class="current-year">2026</span> Cozy Reads
+        </p>
+        <p>Find a book. Start a new chapter.</p>
+        <p>Web Design Final Project</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,1127 @@
+
+/* =================================
+   COZY READS - GLOBAL STYLES
+================================= */
+
+:root {
+    --primary: #6e4d3c;
+    --heading: #4b3328;
+    --background: #faf6ef;
+    --secondary: #ede2d2;
+    --text: #55463d;
+    --white: #ffffff;
+    --border: #ded1c2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--heading);
+    line-height: 1.3;
+}
+
+a {
+    color: var(--primary);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Keyboard Accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #a05b24;
+    outline-offset: 4px;
+}
+
+
+/* =================================
+   NAVIGATION - FLEXBOX
+================================= */
+
+header {
+    background-color: var(--white);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1300px;
+    margin: auto;
+    padding: 22px 6%;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 0;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.nav-links a[aria-current="page"] {
+    border-bottom: 2px solid var(--primary);
+}
+
+
+/* =================================
+   HERO - GRID AND FLEXBOX
+================================= */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 55px;
+    max-width: 1300px;
+    margin: auto;
+    padding: 65px 6%;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.hero h1 {
+    font-size: clamp(2.4rem, 5vw, 4rem);
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 520px;
+}
+
+/* Reusable Button */
+
+.btn {
+    display: inline-block;
+    padding: 13px 26px;
+    border: 2px solid var(--primary);
+    border-radius: 6px;
+    background-color: var(--primary);
+    color: var(--white);
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--heading);
+    border-color: var(--heading);
+}
+
+
+/* =================================
+   HERO BOOK ILLUSTRATION
+================================= */
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--secondary);
+    border-radius: 20px;
+    min-height: 360px;
+    padding: 35px;
+}
+
+.book-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    max-width: 290px;
+}
+
+.standing-book {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 135px;
+    height: 180px;
+    padding: 15px;
+    border: 6px double #d4b89e;
+    border-left: 14px solid #4b3328;
+    background-color: #8d634b;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    text-align: center;
+    transform: rotate(-10deg);
+    box-shadow: 7px 8px 10px #00000018;
+}
+
+.stack-book {
+    height: 28px;
+    border-radius: 4px;
+    margin-top: 4px;
+    border-right: 10px solid #e9dcc8;
+    box-shadow: 3px 4px 6px #00000012;
+}
+
+.book-one {
+    width: 75%;
+    background-color: #65755d;
+}
+
+.book-two {
+    width: 90%;
+    background-color: #b78e67;
+}
+
+.book-three {
+    width: 100%;
+    background-color: #765441;
+}
+
+
+/* =================================
+   SHARED SECTION STYLES
+================================= */
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: 55px auto;
+}
+
+.section-title {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   BOOK CATEGORIES - CSS GRID
+================================= */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.category-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--primary);
+    padding: 25px 20px;
+    border-radius: 10px;
+    color: var(--text);
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-card h3 {
+    font-size: 22px;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px #4b332815;
+}
+
+
+/* =================================
+   FEATURED BOOKS - CSS GRID
+================================= */
+
+.featured-section {
+    background-color: #f0e8dc;
+    padding: 10px 0;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.book-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.book-cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    aspect-ratio: 3 / 4;
+    padding: 20px;
+    border: 8px double #ffffff60;
+    color: white;
+    text-align: center;
+    font-family: Georgia, serif;
+}
+
+.book-cover span {
+    font-size: 24px;
+    line-height: 1.4;
+}
+
+.book-cover small {
+    font-size: 14px;
+}
+
+.cover-green {
+    background-color: #586b51;
+}
+
+.cover-rose {
+    background-color: #946354;
+}
+
+.cover-blue {
+    background-color: #4c6066;
+}
+
+.cover-gold {
+    background-color: #80623d;
+}
+
+.book-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-grow: 1;
+    gap: 12px;
+    padding: 20px;
+}
+
+.book-content h3 {
+    font-size: 21px;
+}
+
+.author {
+    font-size: 14px;
+    color: #756052;
+}
+
+.genre {
+    display: inline-block;
+    background-color: var(--secondary);
+    color: var(--heading);
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 13px;
+}
+
+.card-link {
+    font-weight: bold;
+    color: var(--primary);
+    margin-top: auto;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+footer p:last-child {
+    font-size: 13px;
+}
+
+
+/* =================================
+   TABLET RESPONSIVE LAYOUT
+================================= */
+
+@media (max-width: 1024px) {
+
+    .hero {
+        gap: 30px;
+    }
+
+    .category-grid,
+    .book-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE LAYOUT
+================================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 40px 6%;
+    }
+
+    .hero-visual {
+        min-height: 300px;
+    }
+
+    .hero-content {
+        gap: 18px;
+    }
+
+    .container {
+        margin: 35px auto;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .category-card {
+        padding: 18px 12px;
+    }
+
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .book-cover {
+        aspect-ratio: 4 / 3;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .category-card {
+        transition: none;
+    }
+
+    .category-card:hover {
+        transform: none;
+    }
+}
+
+
+/* =================================
+   EXPLORE BOOKS PAGE
+================================= */
+
+.page-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--secondary);
+    padding: 45px 25px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-intro h1 {
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+}
+
+.page-intro p {
+    max-width: 650px;
+}
+
+
+/* Search and Filter - Flexbox */
+
+.search-panel {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    padding: 25px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.search-field {
+    flex: 2;
+    min-width: 0;
+}
+
+.filter-field {
+    flex: 1;
+    min-width: 0;
+}
+
+.search-panel label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--heading);
+    font-weight: bold;
+}
+
+.search-panel input,
+.search-panel select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #947b69;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--text);
+    background-color: var(--white);
+}
+
+#result-count {
+    margin-bottom: 20px;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+
+/* Book Directory - CSS Grid */
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 22px;
+}
+
+.explore-card {
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 15px;
+    gap: 15px;
+}
+
+.explore-card .book-cover {
+    width: 38%;
+    flex-shrink: 0;
+    aspect-ratio: 3 / 4;
+    padding: 8px;
+    border-width: 4px;
+    gap: 8px;
+    overflow-wrap: anywhere;
+}
+
+.explore-card .book-cover span {
+    font-size: 15px;
+}
+
+.explore-card .book-cover small {
+    font-size: 11px;
+}
+
+.explore-card .book-content {
+    padding: 0;
+    min-width: 0;
+    gap: 10px;
+}
+
+.explore-card h3 {
+    font-size: 19px;
+    overflow-wrap: anywhere;
+}
+
+.cover-sage {
+    background-color: #526e60;
+}
+
+.cover-plum {
+    background-color: #80616b;
+}
+
+
+/* Expandable Book Summaries */
+
+.explore-card details {
+    width: 100%;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+}
+
+.explore-card summary {
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.explore-card details p {
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* Empty Search Results */
+
+.empty-state {
+    padding: 40px 20px;
+    background-color: var(--secondary);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.empty-state h2 {
+    margin-bottom: 12px;
+}
+
+.search-panel[hidden],
+.explore-card[hidden],
+.empty-state[hidden] {
+    display: none;
+}
+
+
+/* Tablet Layout */
+
+@media (max-width: 1024px) {
+
+    .explore-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 700px) {
+
+    .search-panel {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 18px;
+    }
+
+    .explore-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-intro {
+        padding: 30px 18px;
+    }
+
+    .explore-card {
+        padding: 15px;
+    }
+
+    .explore-card .book-cover {
+        max-width: 135px;
+    }
+}
+
+/* =================================
+   READING TIPS PAGE
+================================= */
+
+/* Reading Steps - CSS Grid */
+
+.reading-steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.reading-step {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 28px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.reading-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: var(--secondary);
+    border-radius: 50%;
+    color: var(--primary);
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.reading-step h3 {
+    font-size: 23px;
+}
+
+.reading-step p {
+    line-height: 1.8;
+}
+
+
+/* =================================
+   REUSABLE TIP CARDS
+================================= */
+
+.reading-tips-section {
+    background-color: #f0e8dc;
+    padding: 10px 0;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.tip-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 28px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-top: 4px solid #65755d;
+    border-radius: 10px;
+}
+
+.tip-card h3 {
+    font-size: 22px;
+}
+
+.tip-card p {
+    line-height: 1.8;
+}
+
+
+/* =================================
+   READING CHECKLIST
+================================= */
+
+.reading-checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    background-color: var(--secondary);
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.reading-checklist h2 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.progress-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#progress-text {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+#reading-progress {
+    width: 100%;
+    height: 15px;
+    accent-color: #586b51;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#reading-progress::-webkit-progress-bar {
+    background-color: #d9cbb9;
+    border-radius: 10px;
+}
+
+#reading-progress::-webkit-progress-value {
+    background-color: #586b51;
+    border-radius: 10px;
+}
+
+#reading-progress::-moz-progress-bar {
+    background-color: #586b51;
+    border-radius: 10px;
+}
+
+
+/* Checklist Grid */
+
+.checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.reading-checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.reading-task {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    accent-color: #586b51;
+    cursor: pointer;
+}
+
+.reading-checklist-item:has(input:checked) {
+    background-color: #e2eadc;
+    border-color: #87977c;
+}
+
+.checklist-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#reading-message {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+
+/* =================================
+   TABLET LAYOUT
+================================= */
+
+@media (max-width: 1024px) {
+
+    .reading-steps-grid,
+    .tips-grid {
+        gap: 15px;
+    }
+
+    .reading-step,
+    .tip-card {
+        padding: 20px;
+    }
+}
+
+
+/* =================================
+   MOBILE LAYOUT
+================================= */
+
+@media (max-width: 700px) {
+
+    .reading-steps-grid,
+    .tips-grid,
+    .checklist-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reading-checklist {
+        padding: 22px;
+    }
+
+    .checklist-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .reading-step,
+    .tip-card {
+        padding: 24px;
+    }
+
+    .reading-checklist-item {
+        padding: 15px;
+    }
+}
+
+/* =================================
+   ABOUT PAGE
+================================= */
+
+/* Mission Layout - CSS Grid */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr)
+                           minmax(0, 1fr);
+    align-items: stretch;
+    gap: 45px;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.about-content h1 {
+    font-size: clamp(2.3rem, 4vw, 3.5rem);
+}
+
+.about-content p {
+    line-height: 1.8;
+}
+
+.about-content .btn {
+    margin-top: 10px;
+}
+
+
+/* =================================
+   ABOUT VISUAL
+================================= */
+
+.about-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 35px;
+    background-color: var(--secondary);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.about-visual h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.about-visual p {
+    max-width: 300px;
+}
+
+
+/* Open Book Illustration */
+
+.open-book {
+    display: flex;
+    width: 100%;
+    max-width: 320px;
+    padding: 12px;
+    background-color: var(--primary);
+    border-radius: 10px;
+    box-shadow: 5px 8px 15px #4b332825;
+}
+
+.book-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 13px;
+    width: 50%;
+    min-height: 190px;
+    padding: 20px;
+    background-color: #fff9ed;
+}
+
+.left-page {
+    border-radius: 8px 2px 2px 8px;
+    border-right: 2px solid #c9b49c;
+}
+
+.right-page {
+    border-radius: 2px 8px 8px 2px;
+}
+
+.book-page span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    border-radius: 3px;
+    background-color: #c0ad96;
+}
+
+.book-page span:last-child {
+    width: 65%;
+}
+
+
+/* =================================
+   FAQ COMPONENT
+================================= */
+
+.faq-section {
+    background-color: #f0e8dc;
+    padding: 10px 0;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 25px;
+}
+
+.faq-item summary {
+    color: var(--heading);
+    font-weight: bold;
+    font-size: 17px;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+.faq-item summary:hover {
+    color: var(--primary);
+}
+
+.faq-item[open] {
+    border-color: var(--primary);
+}
+
+.faq-item[open] summary {
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+.faq-item p {
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+.faq-item .card-link {
+    display: inline-block;
+    margin-top: 12px;
+}
+
+
+/* =================================
+   TABLET LAYOUT
+================================= */
+
+@media (max-width: 1024px) {
+
+    .about-layout {
+        gap: 25px;
+    }
+
+    .about-visual {
+        padding: 25px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE LAYOUT
+================================= */
+
+@media (max-width: 700px) {
+
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-visual {
+        padding: 30px 20px;
+    }
+
+    .book-page {
+        min-height: 160px;
+        padding: 15px;
+    }
+
+    .faq-item {
+        padding: 18px;
+    }
+
+    .faq-item summary {
+        font-size: 16px;
+    }
+
+}

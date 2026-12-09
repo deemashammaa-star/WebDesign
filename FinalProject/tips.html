@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover simple reading tips and build a daily reading habit with Cozy Reads.">
+
+    <title>Reading Tips | Cozy Reads</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Cozy Reads</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html">Explore Books</a></li>
+                <li><a href="tips.html" aria-current="page">Reading Tips</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Component 1: Reading Steps -->
+        <section class="container">
+
+            <div class="page-intro">
+                <span class="eyebrow">ONE PAGE AT A TIME</span>
+
+                <h1>Build a Reading Habit</h1>
+
+                <p>
+                    Reading doesn't have to feel like a challenge.
+                    Start with small steps and find a routine
+                    that works for you.
+                </p>
+            </div>
+
+            <h2 class="section-title">Three Simple Steps</h2>
+
+            <p class="section-description">
+                Make reading a part of your everyday routine.
+            </p>
+
+            <div class="reading-steps-grid">
+
+                <article class="reading-step">
+                    <span class="reading-number">01</span>
+
+                    <h3>Set a Small Goal</h3>
+
+                    <p>
+                        Start with ten minutes or a few pages
+                        each day. Focus on consistency rather
+                        than the number of books you finish.
+                    </p>
+                </article>
+
+                <article class="reading-step">
+                    <span class="reading-number">02</span>
+
+                    <h3>Pick a Book</h3>
+
+                    <p>
+                        Choose a book that matches your interests.
+                        Reading is easier when you enjoy
+                        what you are reading.
+                    </p>
+
+                    <a href="explore.html" class="card-link">
+                        Explore Books
+                    </a>
+                </article>
+
+                <article class="reading-step">
+                    <span class="reading-number">03</span>
+
+                    <h3>Make It a Habit</h3>
+
+                    <p>
+                        Find a regular time to read, such as
+                        before bed or during your morning break.
+                        Make it part of your daily routine.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Component 2: Tips Cards -->
+        <section class="reading-tips-section">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Small Tips, Big Difference
+                </h2>
+
+                <p class="section-description">
+                    Simple ways to make reading more enjoyable.
+                </p>
+
+                <div class="tips-grid">
+
+                    <article class="tip-card">
+
+                        <h3>Start Small</h3>
+
+                        <p>
+                            You don't need to read an entire chapter
+                            every day. Even a few pages can help you
+                            develop a consistent reading habit.
+                        </p>
+
+                    </article>
+
+                    <article class="tip-card">
+
+                        <h3>Find Your Space</h3>
+
+                        <p>
+                            Choose a quiet and comfortable spot.
+                            Keep your book nearby and reduce
+                            distractions while reading.
+                        </p>
+
+                    </article>
+
+                    <article class="tip-card">
+
+                        <h3>Keep Exploring</h3>
+
+                        <p>
+                            Try different genres and authors.
+                            If you aren't enjoying a book,
+                            it's okay to choose another one.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Component 3: Reading Checklist -->
+        <section class="container">
+
+            <div class="reading-checklist">
+
+                <h2>Your Daily Reading Checklist</h2>
+
+                <p>
+                    Use this checklist to keep track of
+                    small reading goals throughout your day.
+                </p>
+
+                <div class="progress-info">
+
+                    <label for="reading-progress" id="progress-text">
+                        0 of 4 completed
+                    </label>
+
+                    <progress id="reading-progress"
+                              value="0"
+                              max="4">
+                    </progress>
+
+                </div>
+
+                <div class="checklist-grid">
+
+                    <label class="reading-checklist-item">
+                        <input type="checkbox" class="reading-task">
+                        Pick a book to read
+                    </label>
+
+                    <label class="reading-checklist-item">
+                        <input type="checkbox" class="reading-task">
+                        Read for 10 minutes
+                    </label>
+
+                    <label class="reading-checklist-item">
+                        <input type="checkbox" class="reading-task">
+                        Write a quick note
+                    </label>
+
+                    <label class="reading-checklist-item">
+                        <input type="checkbox" class="reading-task">
+                        Choose tomorrow's reading time
+                    </label>
+
+                </div>
+
+                <div class="checklist-actions">
+
+                    <p id="reading-message" role="status">
+                        Every page counts!
+                    </p>
+
+                    <button type="button"
+                            id="reset-checklist"
+                            class="btn">
+                        Reset Checklist
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; <span class="current-year">2026</span> Cozy Reads
+        </p>
+        <p>Find a book. Start a new chapter.</p>
+        <p>Web Design Final Project</p>
+    </footer>
+
+</body>
+</html>
